@@ -1,5 +1,7 @@
 # Load Testing Project
 
+> **⚠️ Note:** This project was made for fun and will likely not be updated. It's provided as-is for educational and testing purposes.
+
 A professional-grade load testing tool built with **Locust** for testing HTTP services under concurrent load.
 
 ## 📋 Features
